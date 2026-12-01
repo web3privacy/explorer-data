@@ -1,0 +1,53 @@
+id: urnetwork
+name: URnetwork
+categories:
+  - applications
+usecases:
+  - vpn
+ecosystem:
+  - solana
+description: A decentralized privacy network. Traffic exits through members' devices,
+  and providers earn for the bandwidth they share. URnetwork keeps no logs. Open
+  source (MPL-2.0).
+sunset: false
+links:
+  web: https://ur.io
+  github: https://github.com/urnetwork
+  docs: https://ur.xyz
+  twitter: https://x.com/urnetwork
+logos:
+  - file: logo.png
+    ext: png
+    url: https://explorer-data.web3privacy.info/assets/projects/urnetwork/logo.png
+assets_used:
+  - usdc
+  - zcash
+  - xmr
+have_token: false
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: true
+  asset_custody_type: non-custody
+  p2p: true
+privacy_policy:
+  defined: true
+  link: https://ur.io/privacy
+  data_usage: none
+tracebility:
+  kyc: false
+  tracked_data: none
+default_privacy: true
+audits:
+  - name: Cure53 - connect protocol, data plane, session encryption and peer identity;
+      all findings fixed and verified by Cure53
+    link: https://cure53.de/pentest-report_urnetwork.pdf
+    time: "2026-11"
+team:
+  anonymous: false
+  company:
+    link: https://ur.io
