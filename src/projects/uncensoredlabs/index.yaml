@@ -1,33 +1,52 @@
+id: uncensoredlabs
+name: UncensoredLabs
 categories:
   - infrastructure
 usecases:
   - ai
 ecosystem:
-  - other
-description: UncensoredLabs offers uncensored and abliterated AI models through
-  an OpenAI-compatible API with prepaid token pricing. Account-key registration
-  and login do not require an email address or password, VPN access is
-  supported, and the service does not require KYC. The owner confirms Monero
-  (XMR) payments are supported through OxaPay; no current public Monero payment
-  proof URL is available. The application servers do not store prompts or model
-  responses; the inference provider's separate retention policy applies.
-  Content-free account, usage, security and financial records are retained under
-  the published policies. This is a hosted paid AI API.
+  - monero
+  - multichain
+assets_used:
+  - xmr
+  - btc
+  - eth
+  - usdt
+  - usdc
+  - sol
+description: UncensoredLabs offers uncensored and abliterated open-weight AI models
+  through OpenAI-compatible (Chat Completions, Responses), Anthropic
+  Messages-compatible, and hosted browser Chat interfaces with prepaid token
+  pricing starting at $3. Account-key registration and login require no email
+  address or password, VPN access is supported, and KYC is never requested.
+  Prepaid credits can be funded with Monero (XMR), Bitcoin (BTC), Ethereum
+  (ETH), USDT, USDC, Litecoin (LTC), and Solana (SOL) via OxaPay, publicly
+  documented at https://uncensoredlabs.dev/pricing and
+  https://uncensoredlabs.dev/docs/billing#credits. Application servers do not
+  store prompts, model responses, or tool-call payloads; optional chat history
+  stays locally in the user's browser.
 sunset: false
+have_token: false
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
 links:
   web: https://uncensoredlabs.dev/
   docs: https://uncensoredlabs.dev/docs
+  changelog: https://uncensoredlabs.dev/changelog
+  github: https://github.com/UncensoredLabs
+  twitter: https://x.com/uncensoredlabs0
+  telegram: https://t.me/uncensoredlabs
 privacy_policy:
-  defined: false
+  defined: true
   link: https://uncensoredlabs.dev/privacy
-  data_usage: Account operation, billing and usage accounting, and security.
-    Inference and network providers process data under their separate policies.
+  data_usage: Content-free account, usage metadata (30-day default retention),
+    billing, and security records only. Application servers never store prompts,
+    model responses, or tool-call payloads. Full retention schedule at
     https://uncensoredlabs.dev/retention
 tracebility:
   kyc: false
-  tracked_data: Content-free account, usage, security and financial records.
-    Application servers do not store prompts, responses or tool-call payloads;
-    optional browser-only chat history.
-name: UncensoredLabs
-have_token: false
-id: uncensoredlabs
+  tracked_data: Content-free account, usage metadata, security, and financial
+    records. Application servers do not store prompts, responses, or tool-call
+    payloads; optional browser-only chat history.
