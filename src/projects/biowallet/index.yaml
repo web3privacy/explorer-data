@@ -44,7 +44,7 @@ logos:
     url: https://explorer-data.web3privacy.info/assets/projects/biowallet/logo.png
 sunset: false
 assets_used:
-  - ETH
+  - eth
 tokens: []
 project_phase: mainnet
 blockchain_features:
