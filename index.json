@@ -26249,6 +26249,88 @@
       ]
     },
     {
+      "id": "kohaku",
+      "name": "Kohaku",
+      "categories": [
+        "infrastructure"
+      ],
+      "description": "Privacy-first JavaScript tooling for Ethereum wallets, maintained in the Ethereum Foundation GitHub organization. One plugin interface for shielded pool protocols (Privacy Pools, Tornado Cash, RAILGUN), a provider abstraction that includes the Helios and Colibri light clients, and a post-quantum ERC-4337 account. Parts of it are marked as not ready for production use.",
+      "links": {
+        "web": "https://ethereum.github.io/kohaku/",
+        "blog": "",
+        "github": "https://github.com/ethereum/kohaku",
+        "forum": "",
+        "docs": "https://ethereum.github.io/kohaku/",
+        "whitepaper": "",
+        "block_explorer": "",
+        "governance": "",
+        "twitter": "",
+        "discord": "",
+        "telegram": "",
+        "lens": "",
+        "farcaster": ""
+      },
+      "usecases": [
+        "infrastructure",
+        "research-and-development"
+      ],
+      "have_token": false,
+      "third_party_dependency": "",
+      "logos": [
+        {
+          "file": "logo.svg",
+          "ext": "svg",
+          "url": "https://explorer-data.web3privacy.info/assets/projects/kohaku/logo.svg"
+        }
+      ],
+      "ecosystem": [
+        "ethereum"
+      ],
+      "sunset": false,
+      "assets_used": [
+        "eth"
+      ],
+      "tokens": [],
+      "project_phase": "alpha",
+      "project_status": {
+        "live_status": true,
+        "mainnet": false,
+        "testnet": true,
+        "version": "alpha"
+      },
+      "blockchain_features": {
+        "opensource": true,
+        "upgradability": {
+          "enabled": false
+        },
+        "asset_custody_type": "non-custody",
+        "encryption": "",
+        "p2p": false
+      },
+      "storage": {},
+      "privacy_policy": {
+        "defined": false,
+        "link": "",
+        "data_usage": ""
+      },
+      "compliance": "",
+      "tracebility": {
+        "kyc": false,
+        "tracked_data": "",
+        "sign_in_type_requirments": []
+      },
+      "default_privacy": false,
+      "audits": [],
+      "social_trust": "",
+      "technical_spof": "",
+      "team": {
+        "anonymous": false,
+        "teammembers": []
+      },
+      "funding": [],
+      "history": []
+    },
+    {
       "id": "ambire-wallet",
       "name": "Ambire Wallet",
       "categories": [
