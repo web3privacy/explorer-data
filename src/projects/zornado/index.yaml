@@ -1,0 +1,66 @@
+name: Zornado
+categories:
+  - applications
+usecases:
+  - defi
+  - bridge
+  - currency
+ecosystem:
+  - monero
+  - bitcoin
+  - ethereum
+  - solana
+  - multichain
+description: Zornado (https://zornado.cash) is an account-free cross-chain
+  cryptocurrency swap service across 210 live pairs supporting Bitcoin (BTC),
+  Ethereum (Mainnet, Arbitrum, Base), Solana (SOL), Monero (XMR), shielded Zcash
+  Orchard unified addresses (u1), Hyperliquid UZEC, Tron (TRX), USDC, and USDT.
+  Users and AI agents can request address-free rate estimates or executable
+  Ed25519-signed quotes with an explicit minimum output bound and offline
+  signature verification without creating an account or API key. Standard routes
+  carry a 0% Zornado service fee up to $100 USD equivalent. Zornado keeps no
+  HTTP access logs, sets no tracking cookies, provides an official Tor v3 onion
+  mirror, and automatically purges order records 72 hours after verified
+  completion or refund at the next hourly cleanup. Public developer interfaces
+  include OpenAPI 3.1 REST (https://zornado.cash/openapi.json), a 144-pair
+  BestChange XML rates feed (https://zornado.cash/rates.xml), a remote
+  Streamable HTTP MCP server (https://zornado.cash/mcp, cash.zornado/swap
+  v1.4.3), and a 20% ZEC partner revenue share (https://zornado.cash/referrals).
+  Not available in the US, EEA, or UK.
+sunset: false
+have_token: false
+assets_used:
+  - XMR
+  - ZEC
+  - BTC
+  - ETH
+  - SOL
+  - USDC
+  - USDT
+  - TRX
+links:
+  web: https://zornado.cash
+  docs: https://zornado.cash/openapi.json
+  twitter: https://x.com/ZornadoCash
+project_status:
+  version: mainnet
+  live_status: true
+  mainnet: true
+  testnet: false
+blockchain_features:
+  opensource: false
+  p2p: false
+  encryption: Ed25519-signed quotes, Zcash Orchard shielded unified addresses
+    (u1), Monero RingCT subaddresses, Tor v3 onion service
+privacy_policy:
+  defined: true
+  link: https://zornado.cash/privacy
+compliance: Not available in the US, EEA, or UK; automated OFAC
+  sanctioned-address screening on inflows and outflows
+  (https://zornado.cash/aml)
+default_privacy: false
+tracebility:
+  kyc: false
+  tracked_data: Keeps no HTTP access logs; order routing records purged 72 hours
+    after verified completion or refund
+id: zornado
