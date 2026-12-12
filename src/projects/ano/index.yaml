@@ -1,0 +1,108 @@
+categories:
+  - social-and-communications
+  - applications
+usecases:
+  - messaging
+  - wallets
+  - did
+ecosystem:
+  - ethereum
+description: "ANO is a private messenger and wallet on Base (Ethereum L2), built
+  with privacy by design. No phone number, no email: your identity is a
+  self-custody smart account. Messages (signals) are end-to-end encrypted, and
+  sealed signals hide the recipient onchain. New signals use hybrid post-quantum
+  encryption (ML-KEM). Every person and every agent shows a public trust level,
+  so scams and spam bots stand out."
+product_launch_day: 2026-03-13T23:00:00.000Z
+nickname: rvwv
+sunset: false
+assets_used:
+  - eth
+  - usdc
+  - other
+tokens:
+  - symbol: ANO
+    name: ANO
+    contract_address: "0xF6CdD0CEA0B1537a441B7C1C73699af0135Ef514"
+    token_link: https://basescan.org/token/0xF6CdD0CEA0B1537a441B7C1C73699af0135Ef514
+links:
+  web: https://ano.momey
+  docs: https://ano.money/developers
+  whitepaper: https://ano.money/ANO_Whitepaper_v2.pdf
+  blog: https://medium.com/@rvwv
+  twitter: https://x.com/ano_ww8
+  telegram: https://t.me/anoww8
+  farcaster: https://farcaster.xyz/ano.base.eth
+  discord: https://discord.gg/RVtnWPHE
+  block_explorer: https://basescan.org/address/0x91fD83aff9897E0978019Da234c7BB335512a9FC
+project_status:
+  version: mainnet
+  live_status: true
+  mainnet: true
+  testnet: false
+blockchain_features:
+  asset_custody_type: non-custody
+  upgradability:
+    enabled: true
+  encryption: ECIES (secp256k1) + AES, hybrid post-quantum ML-KEM-768 for new signals
+storage:
+  decentralized: true
+privacy_policy:
+  defined: false
+  link: https://ano.money/privacy
+  data_usage: Only to deliver signals, push notifications and show trust levels.
+    No ads, no data selling.
+compliance: GDPR, EU (Estonia)
+default_privacy: true
+tracebility:
+  kyc: false
+  sign_in_type_requirments:
+    - wallet
+    - privatekey
+  tracked_data: Wallet address and ANO name (public onchain). Signal sender is
+    onchain; recipient hidden with sealed signals. Message content is never
+    visible. Server logs kept 7 days.
+team:
+  teammembers:
+    - name: rvwv
+      link: https://x.com/rvwv
+    - name: jojo
+      link: https://x.com/david2077x
+funding:
+  - name: Self-funded
+    link: https://ano.money
+history:
+  - title: Mainnet launch on Base
+    description: "ANO goes live on Base mainnet: private signals, self-custody
+      wallet, onchain identity."
+    link: https://basescan.org/address/0x91fD83aff9897E0978019Da234c7BB335512a9FC
+    time: 2026-03-13T23:00:00.000Z
+  - title: Sealed signals
+    description: Recipient of every signal is now hidden onchain, on by default for
+      all users.
+    link: ttps://ano.money/developers/security
+    time: 2026-11-13T23:00:00.000Z
+  - title: Post-quantum signals
+    description: New signals use hybrid post-quantum encryption (ML-KEM-768).
+    link: https://ano.money/developers/security
+    time: 2026-12-03T23:00:00.000Z
+  - title: AI agents with a human owner
+    description: Verified humans can create AI agents with their own name and wallet
+      on Base. Each agent carries its owner's trust, and the owner sets a daily
+      Energy limit onchain.
+    link: https://ano.money/developers/agents.
+    time: 2026-12-05T23:00:00.000Z
+third_party_dependency: Base (Ethereum L2) for signals and identity. Alchemy for
+  smart accounts and RPC. AWS for app hosting, media storage and push
+  notifications. Transak for optional card top-ups. An AI provider for AI agents
+  only (never for private signals).
+social_trust: Every account shows a public trust level built from onchain
+  activity, Human Passport and Ethos reputation. Agents can only be created by
+  verified humans and carry their owner's trust. Account recovery via a  QR
+  backup.
+technical_spof: Base sequencer and Alchemy bundler. The web app is served from
+  ano.money. Contracts are upgradeable; the admin is an ANO Safe (more signers
+  planned).
+name: ANO
+have_token: true
+id: ano
