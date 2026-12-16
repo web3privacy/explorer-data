@@ -58,7 +58,7 @@ tracebility:
   sign_in_type_requirments:
     - wallet
     - privatekey
-  tracked_data:   tracked_data: Wallet address and ANO name (public onchain). Sealed signals hide
+  tracked_data: Wallet address and ANO name (public onchain). Sealed signals hide
     both the recipient and the sender onchain (sent through a relay with blind
     tickets). Message content is never visible. Server logs kept 7 days.
 team:
