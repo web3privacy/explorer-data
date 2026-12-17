@@ -1,0 +1,30 @@
+categories:
+  - defi
+usecases:
+  - bridge
+  - defi
+ecosystem:
+  - multichain
+  - bitcoin
+  - ethereum
+  - monero
+  - solana
+description: "Non-custodial cross-chain swap aggregator. MeritSwap compares
+  quotes from THORChain, NEAR Intents, Maya, Relay, RIFT and more, and picks the
+  best route with 0% added fees. Privacy features: swaps pay straight into
+  shielded Zcash (u1) addresses via NEAR Intents, and Private mode (via Houdini)
+  unlinks sending and receiving wallets, including native XMR swaps. No account,
+  no KYC, open-source core (AGPL)."
+sunset: false
+links:
+  web: https://meritswap.com
+  blog: https://meritswap.com/blog
+  github: https://github.com/MeritSwap/merit-core
+  docs: https://meritswap.com/developers
+  twitter: https://x.com/MeritSwap
+  telegram: https://t.me/meritswap
+name: MeritSwap
+have_token: false
+privacy_policy:
+  defined: false
+id: meritswap
