@@ -1,0 +1,68 @@
+categories:
+  - infrastructure
+  - applications
+usecases:
+  - did
+  - kyc-solution
+  - events
+  - data-management
+ecosystem:
+  - other
+description: >-
+  The Vetted Room is privacy-first access infrastructure for high-trust rooms.
+  Users prove an asset tier (A8/A9) without exposing balances or PII using
+  Passkey (WebAuthn), zkTLS (Primus Labs), SD-JWT verifiable credentials, and a
+  dynamic replay-resistant Door Pass QR.
+
+
+  Demo A8 card is mock-issued for showcase; we do not claim real user asset
+  verification yet. Payment never grants a tier; A8/A9 can only be issued by the
+  verification callback (tier_scope = net_worth). No custody, no asset
+  management, no trade matching.
+product_launch_day: 2026-12-15T16:00:00.000Z
+sunset: false
+links:
+  web: https://thevettedroom.com
+  github: https://github.com/vettedroom/the-vetted-room
+  twitter: https://x.com/TheVettedRoom
+  docs: https://github.com/vettedroom/the-vetted-room
+project_status:
+  version: mvp
+  live_status: true
+  mainnet: false
+  testnet: false
+blockchain_features:
+  asset_custody_type: non-custody
+  opensource: true
+  encryption: zkTLS (Primus Labs), Passkey (WebAuthn), SD-JWT VC (ES256)
+default_privacy: true
+privacy_policy:
+  defined: false
+  link: https://thevettedroom.com/privacy
+  data_usage: Used to administer accounts, prove identity control, issue signed
+    selectively disclosable tier credentials, and process billing; no sale of
+    personal data and no advertising use
+compliance: Non-custodial; no custody, asset management, or trade matching
+tracebility:
+  kyc: false
+  sign_in_type_requirments:
+    - email
+  tracked_data: Email, WebAuthn credential ID and public key, ES256 public key,
+    tier conclusion (A8/A9), proof reference, timestamp, billing records
+    (transaction ID, status, price, currency); no raw balances, account numbers,
+    transaction history, or PII stored
+third_party_dependency: Primus Labs (zkTLS verification), Dodo Payments
+  (membership checkout / payment processing)
+social_trust: Open-source codebase on GitHub (vettedroom/the-vetted-room),
+  public Product Hunt launch page, and public X account (@TheVettedRoom).
+  Invite-only Genesis Trust Node network is being onboarded.
+technical_spof: zkTLS attestation depends on Primus Labs as third-party
+  provider; MVP backend and credential issuer run on a centralized
+  FastAPI/PostgreSQL/Redis deployment (single issuer verification callback).
+team:
+  teammembers:
+    - name: Qingyu Zhao
+      link: https://x.com/TheVettedRoom
+name: The Vetted Room
+have_token: false
+id: the-vetted-room
