@@ -1,0 +1,39 @@
+id: bitpont
+name: Bitpont
+categories:
+  - defi
+usecases:
+  - bridge
+  - defi
+ecosystem:
+  - ethereum
+  - solana
+description: Bitpont lets users preview a USDC bridge quote without sharing a wallet address. It proxies token images and keeps optional wallet history in the browser. Transfers are public on-chain.
+project_type: Swap and bridge interface
+assets_used:
+  - usdc
+  - eth
+  - sol
+fee: Public quote previews are free within usage limits. Interface, provider and network fees can apply to transfers.
+links:
+  web: https://www.bitpont.com/bridge/
+  docs: https://www.bitpont.com/help/bridge/
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+blockchain_features:
+  opensource: false
+  asset_custody_type: non-custody
+privacy_policy:
+  defined: true
+  link: https://www.bitpont.com/privacy/
+  data_usage: Bitpont processes IP addresses and request metadata. Quotes can disclose the network, token pair, amount and any supplied addresses to Bitpont and route providers. Wallet-value history is opt-in and can be cleared separately from recovery records.
+default_privacy: false
+third_party_dependency: Wallets, RPC endpoints, quote providers and settlement protocols
+technical_spof: The hosted service handles quote requests.
+team:
+  anonymous: false
+  company:
+    link: https://www.bitpont.com/about/
