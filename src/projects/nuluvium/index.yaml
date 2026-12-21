@@ -9,8 +9,9 @@ description: >-
   random times, and each piece is bought from a fresh address through a
   relayer, so trades do not trace back to the depositor. Private from other
   readers of the chain, not from Robinhood, which runs the chain and issues the
-  stock tokens. Privacy is weak while the set of depositors is small. Testnet
-  only, not audited.
+  stock tokens. Privacy is weak while the set of depositors is small. Live on
+  Robinhood Chain mainnet since 2026-12-01; testnet stays as a practice mode.
+  Not audited.
 product_launch_day: "2026-11-16"
 project_type: Private routing for stock token trades
 fee: 0.10 USDG per piece (or gas + 20% if higher)
@@ -22,7 +23,7 @@ links:
   whitepaper: ""
   blog: ""
   twitter: https://x.com/NuluviumHQ
-  block_explorer: https://explorer.testnet.chain.robinhood.com
+  block_explorer: https://robinhoodchain.blockscout.com
   forum: ""
   governance: ""
   discord: ""
@@ -45,12 +46,12 @@ ecosystem:
 sunset: false
 assets_used:
   - other
-project_phase: testnet
+project_phase: mainnet
 project_status:
   live_status: true
-  mainnet: false
+  mainnet: true
   testnet: true
-  version: testnet
+  version: mainnet
 blockchain_features:
   opensource: true
   upgradability:
@@ -69,7 +70,7 @@ privacy_policy:
     wallet address.
 compliance: >-
   Approved-set screening of every deposit (sanctions lists, the stock token
-  issuer's blocklist, a denylist, deposit caps), every approved set published;
+  issuer's blocklist, a denylist; caps in practice mode only), every approved set published;
   not offered in the US and restricted countries
 tracebility:
   kyc: false
@@ -86,8 +87,9 @@ technology:
     - private
 audits: []
 social_trust: >-
-  Testnet owner roles (Router allowlist and pause, Privacy Pools Entrypoint
-  upgrade) are held by a Safe 2-of-2 since 2026-11-21. Depositors can always
+  Mainnet owner roles (Router allowlist and pause, Privacy Pools Entrypoint
+  upgrade) are held by a Safe 2-of-2 since 2026-12-01. Router v1 source is
+  verified on Sourcify. Depositors can always
   withdraw with ragequit on the pool contract.
 technical_spof: >-
   Two relayers, both run by the team (one down does not stop pieces; together
@@ -101,4 +103,9 @@ history:
     event_type: launch
     description: Web app and MCP server live on Robinhood Chain testnet
     time: "2026-11-16T00:00:00.000Z"
+    link: https://nuluvium.com/stats
+  - title: Mainnet
+    event_type: launch
+    description: Web app and MCP server live on Robinhood Chain mainnet, open to everyone from 2026-12-02
+    time: "2026-12-01T00:00:00.000Z"
     link: https://nuluvium.com/stats
