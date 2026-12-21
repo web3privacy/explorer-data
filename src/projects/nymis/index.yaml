@@ -1,0 +1,32 @@
+categories:
+  - applications
+  - infrastructure
+usecases:
+  - research-and-development
+  - data-management
+  - wallets
+ecosystem:
+  - ethereum
+description: Nymis is a crypto privacy toolkit for analyzing wallet exposure,
+  discovering address connections and comparing private crypto swaps.
+product_launch_day: 2026-09-08T22:00:00.000Z
+sunset: false
+links:
+  web: https://nymis.io/
+  blog: https://nymis.io/blog
+  docs: https://nymis.io/docs
+  twitter: https://x.com/nymis_privacy
+  telegram: https://t.me/+OfljTsid2z8zNjRk
+project_status:
+  version: mainnet
+  live_status: true
+  mainnet: true
+  testnet: false
+blockchain_features:
+  asset_custody_type: non-custody
+privacy_policy:
+  defined: false
+  link: https://nymis.io/privacy-policy
+name: Nymis
+have_token: false
+id: nymis
