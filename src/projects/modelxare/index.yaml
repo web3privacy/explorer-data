@@ -1,0 +1,28 @@
+categories:
+  - applications
+  - infrastructure
+usecases:
+  - ai
+ecosystem:
+  - other
+description: modelXare is an open-source decentralized AI project that runs
+  small models locally in the browser. A fast System 1 model decides what's
+  needed, while System 2 language models do the work, such as sorting,
+  summarizing, writing and translating. User data is not uploaded, and people
+  can share models through an open catalog. Models are published as signed Nostr
+  releases and distributed via IPFS, torrents and HTTP mirrors.
+sunset: false
+links:
+  web: https://modelxare.com
+  github: https://github.com/wexare-ai/modelxare
+blockchain_features:
+  opensource: true
+  p2p: true
+storage:
+  decentralized: true
+default_privacy: true
+name: modelXare
+have_token: false
+privacy_policy:
+  defined: false
+id: modelxare
