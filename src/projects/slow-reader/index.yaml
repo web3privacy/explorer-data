@@ -1,0 +1,34 @@
+categories:
+  - social-and-communications
+usecases:
+  - research-and-development
+  - events
+  - other
+ecosystem:
+  - other
+description: "I want to share my project: Slow Reader, a reader for
+  Bluesky/Mastodon/RSS/Telegram feeds to take back your socials from Big Tech."
+product_launch_day: 2026-11-03T23:00:00.000Z
+nickname: ""
+sunset: false
+links:
+  web: https://slowreader.app/
+  github: https://github.com/hplush/slowreader
+project_status:
+  version: mvp
+  live_status: true
+  mainnet: false
+  testnet: false
+privacy_policy:
+  defined: false
+  link: https://slowreader.app/docs/privacy
+team:
+  teammembers:
+    - name: Andrey Sitnik
+      link: https://sitnik.es/
+funding:
+  - name: GitHub Sponsors
+    link: https://github.com/sponsors/ai/
+name: Slow Reader
+have_token: false
+id: slow-reader
