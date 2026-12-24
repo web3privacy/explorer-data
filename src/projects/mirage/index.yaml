@@ -10,25 +10,25 @@ usecases:
   - research-and-development
 ecosystem:
   - ethereum
-description: Mirage is an EVM-focused privacy solution that enables users to
-  transact with stablecoins using on-chain privacy, without revealing that
-  they're using a privacy system. Unlike traditional privacy tools that leave
-  detectable traces on-chain, Mirage aims to make private transactions
-  indistinguishable from regular ones, addressing a key limitation of existing
-  solutions.
+project_type: Private stablecoin payments on Ethereum
+description: Mirage lets you send stablecoins privately on Ethereum. Pay one or
+  many recipients in USDC, USDT or ETH. Each recipient gets a standard transfer
+  from a node without signing up or claiming funds. Your funding address and the
+  other recipients stay off that payment.
 sunset: false
 assets_used:
   - usdt
-  - other
+  - usdc
   - eth
 have_token: false
 tokens: []
 links:
-  web: https://mirageprivacy.com
-  blog: https://blog.mirageprivacy.com
+  web: https://www.mirageprivacy.com/
+  blog: https://www.mirageprivacy.com/blog/
   github: https://github.com/mirageprivacy
   forum: ""
   docs: https://docs.mirageprivacy.com
+  education: https://docs.mirageprivacy.com/learn/getting-started/your-first-private-payment/
   whitepaper: ""
   block_explorer: ""
   governance: ""
@@ -37,28 +37,33 @@ links:
   telegram: https://t.me/mirageprivacy
   lens: ""
   farcaster: ""
-project_phase: testnet
+project_phase: mainnet
 project_status:
   live_status: true
   mainnet: true
   testnet: false
   version: mainnet
+technology:
+  type: ZK proofs and TEEs
+  features:
+    - Single-use escrows
+    - Trustless ZK verifier
+    - Batch transactions
 blockchain_features:
   opensource: true
   upgradability:
     enabled: false
   asset_custody_type: non-custody
-  encryption: ""
+  encryption: ECIES for payment instructions
   p2p: true
 storage: {}
 privacy_policy:
-  defined: false
-  link: https://docs.mirageprivacy.com/compliance/privacy-policy
-  data_usage: ""
+  defined: true
+  link: https://docs.mirageprivacy.com/learn/legal/privacy-policy/
+  data_usage: Fee quotes, transfer status, wallet screening and optional workspace sync
 compliance: No-KYC real-time wallet screening
 tracebility:
   kyc: false
-  tracked_data: ""
   sign_in_type_requirments:
     - wallet
 default_privacy: true
@@ -73,8 +78,6 @@ team:
       link: https://x.com/0xNimaRa
     - name: Ossian Mapes
       link: https://x.com/ozwaldorf_
-    - name: Samuel Alake
-      link: https://x.com/g4titan_
 funding:
   - name: Seed Round
     link: https://decrypt.co/364481/mirage-announces-seed-round-and-closed-alpha-for-private-stablecoin-transfers
@@ -83,6 +86,11 @@ history:
     description: ""
     link: https://decrypt.co/364481/mirage-announces-seed-round-and-closed-alpha-for-private-stablecoin-transfers
     time: 2026-04-14T22:00:00.000Z
+  - title: Open Beta Release
+    description: Private payments on Ethereum with zero-knowledge proofs of
+      delivery and encrypted workspaces for team approvals.
+    link: https://www.mirageprivacy.com/blog/mirage-open-beta-zk-escrows-and-encrypted-workspaces/
+    time: "2026-12-16"
 logos:
   - file: logo.jpeg
     ext: jpeg
