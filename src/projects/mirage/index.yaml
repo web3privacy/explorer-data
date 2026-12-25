@@ -14,7 +14,8 @@ project_type: Private stablecoin payments on Ethereum
 description: Mirage lets you send stablecoins privately on Ethereum. Pay one or
   many recipients in USDC, USDT or ETH. Each recipient gets a standard transfer
   from a node without signing up or claiming funds. Your funding address and the
-  other recipients stay off that payment.
+  other recipients stay off that payment. The asset, amount and time of each
+  transfer remain public.
 sunset: false
 assets_used:
   - usdt
@@ -60,7 +61,11 @@ storage: {}
 privacy_policy:
   defined: true
   link: https://docs.mirageprivacy.com/learn/legal/privacy-policy/
-  data_usage: Fee quotes, transfer status, wallet screening and optional workspace sync
+  data_usage: >-
+    Fee quotes, transfer status, wallet screening and optional workspace sync.
+    Before funding, the app’s signed quote includes the funding address, assets,
+    amounts and salted participant commitments. After funding, the API screens
+    each address separately and can link it to the same quote.
 compliance: No-KYC real-time wallet screening
 tracebility:
   kyc: false
