@@ -1,0 +1,88 @@
+id: acechange
+name: AceChange
+categories:
+  - defi
+usecases:
+  - defi
+  - bridge
+ecosystem:
+  - bitcoin
+  - ethereum
+  - monero
+  - solana
+  - multichain
+  - other
+description: Crypto swap service, online since 2019. A swap needs no account and
+  no ID; the user enters a receiving address and sends the deposit. 1,900+
+  cryptocurrencies on 130+ networks, including Monero and Zcash. Works in the
+  browser and in Telegram; AI agents can use an API and an MCP server.
+sunset: false
+assets_used:
+  - btc
+  - eth
+  - xmr
+  - zcash
+  - usdt
+  - usdc
+  - dai
+  - sol
+  - other
+have_token: false
+tokens: []
+fee: Included in the rate shown before the order
+links:
+  web: https://www.acechange.io/
+  blog: https://www.acechange.io/guides/
+  github: https://github.com/cryptotrust1/ai-agent-crypto-payments
+  forum: ""
+  docs: https://www.acechange.io/how-to-swap-crypto/
+  whitepaper: ""
+  block_explorer: ""
+  governance: ""
+  twitter: https://x.com/Ace__Change
+  discord: ""
+  telegram: https://t.me/AceChange_USDT_NON_KYC
+  lens: ""
+  farcaster: ""
+team:
+  anonymous: false
+  company:
+    link: https://www.acechange.io/about/
+  teammembers: []
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: false
+  p2p: false
+  upgradability:
+    enabled: false
+storage:
+  decentralized: false
+privacy_policy:
+  defined: true
+  link: https://www.acechange.io/privacy-policy-2/
+  data_usage: Carrying out the swap, order emails if an address was entered, and
+    protection against abuse. Statistics only after consent. No advertising, no
+    sale of data.
+tracebility:
+  kyc: false
+  tracked_data: Coins, amounts, receiving address, IP address and country, browser,
+    language and a device code. Email only if the user enters one. Orders are
+    kept for 5 years.
+  sign_in_type_requirments: []
+compliance: ""
+third_party_dependency: An independent exchange partner carries out each swap under
+  its own terms, which are linked before the order is created
+social_trust: ""
+technical_spof: Availability of the exchange partner that carries out the swap
+audits: []
+funding: []
+history: []
+logos:
+  - file: logo.png
+    ext: png
+    url: https://explorer-data.web3privacy.info/assets/projects/acechange/logo.png
