@@ -12,7 +12,7 @@ ecosystem:
   - solana
   - multichain
   - other
-description: Crypto swap service, online since 2019. A swap needs no account and
+description: Anonymous, non-KYC crypto swaps, online since 2019. A swap needs no account and
   no ID; the user enters a receiving address and sends the deposit. 1,900+
   cryptocurrencies on 130+ networks, including Monero and Zcash. Works in the
   browser and in Telegram; AI agents can use an API and an MCP server.
