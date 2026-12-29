@@ -1,0 +1,26 @@
+id: tovahub
+name: TovaHub
+categories:
+  - infrastructure
+usecases:
+  - infrastructure
+  - computing
+ecosystem:
+  - other
+description: >-
+  Self-managed Linux VPS hosting. Standard email signup requires no legal
+  name or ID upload. Customers deposit USDC or USDT on a supported network
+  to fund a team USD balance, then place a separate server order.
+links:
+  web: https://tovahub.com/
+  docs: https://tovahub.com/docs/
+assets_used:
+  - usdc
+  - usdt
+privacy_policy:
+  defined: true
+  link: https://tovahub.com/privacy/
+  data_usage: >-
+    Processes account and payment information to provide the service and
+    records visitor IP addresses for analytics.
+sunset: false
