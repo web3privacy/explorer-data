@@ -20,3 +20,7 @@ ecosystem:
   - other
   - multichain
 sunset: true
+assets_used:
+  - eth
+privacy_policy:
+  defined: false
