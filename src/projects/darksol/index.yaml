@@ -1,0 +1,55 @@
+id: darksol
+name: DarkSol
+categories:
+  - applications
+  - defi
+usecases:
+  - defi
+  - dapps
+ecosystem:
+  - solana
+description: Private transfers on Solana mainnet. DarkSol compares the live Solana
+  privacy pools (Privacy Cash, Cloak, Umbra), routes SOL, USDC or USDT transfers
+  through the one most likely to keep the sender private, and refuses a send that
+  would not be. It also offers private payment links and a Trace tool that runs
+  chain-analysis linking rules against any pool withdrawal using only public data.
+  Non-custodial; DarkSol runs no pool of its own.
+sunset: false
+links:
+  web: https://darksol.app
+  github: https://github.com/DarkSolPrivacy/darksol_frontend
+  docs: https://docs.darksol.app
+  twitter: https://x.com/DarkSolapp
+  telegram: https://t.me/darksolapp
+logos:
+  - file: logo.png
+    ext: png
+    url: https://explorer-data.web3privacy.info/assets/projects/darksol/logo.png
+assets_used:
+  - sol
+  - usdc
+  - usdt
+have_token: false
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: false
+  asset_custody_type: non-custody
+privacy_policy:
+  defined: false
+tracebility:
+  kyc: false
+  tracked_data: No accounts. Route planning receives only the token, amount and
+    split between recipients, never wallet or recipient addresses. Anonymous
+    event counts without addresses or amounts, skipped under Do Not Track or GPC.
+  sign_in_type_requirments:
+    - Solana wallet
+default_privacy: true
+third_party_dependency: Privacy Cash, Cloak and Umbra pool programs and relayers;
+  Jupiter for swaps
+team:
+  anonymous: true
