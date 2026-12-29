@@ -1,0 +1,51 @@
+id: veerswap
+name: VeerSwap
+categories:
+  - defi
+usecases:
+  - defi
+  - bridge
+ecosystem:
+  - multichain
+description: "Non-custodial cross-chain crypto swap service across 70+ chains and 300+ assets using deposit addresses. Standard swaps require no sign-up, no wallet connection, and no ERC-20 token approvals, with a maximum 0.25% service fee included in the quote."
+sunset: false
+assets_used:
+  - btc
+  - eth
+  - usdt
+  - sol
+  - other
+have_token: false
+tokens: []
+links:
+  web: https://veerswap.com/
+  blog: https://veerswap.com/guides
+  github: https://github.com/naonao7k7k-cloud
+  forum: ""
+  docs: https://veerswap.com/guides/wrong-network
+  whitepaper: ""
+  block_explorer: ""
+  governance: ""
+  twitter: https://x.com/veerswap
+  discord: ""
+  telegram: https://t.me/veerswap
+  lens: ""
+  farcaster: ""
+blockchain_features:
+  opensource: false
+  upgradability:
+    enabled: false
+  asset_custody_type: non-custody
+  encryption: ""
+privacy_policy:
+  defined: true
+  link: https://veerswap.com/privacy
+  data_usage: ""
+tracebility:
+  kyc: false
+  tracked_data: ""
+  sign_in_type_requirments: []
+default_privacy: false
+team:
+  anonymous: true
+  teammembers: []
