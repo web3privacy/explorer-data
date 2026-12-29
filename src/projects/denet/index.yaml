@@ -4,41 +4,52 @@ categories:
   - applications
 ecosystem:
   - other
-description: 'Decentralized Storage Protocol for Web3 services '
+description: Storage app for photos, documents and backups. The key is created
+  on your device and files are encrypted there before upload. Independent node
+  operators store the encrypted parts, and the privacy policy says DeNet cannot
+  view or decrypt stored content.
 team:
   anonymous: false
   teammembers:
     - name: Denis Shelestov
-      link: 'https://x.com/djdeniro1'
+      link: https://x.com/djdeniro1
     - name: Daniil Maslov
-      link: 'https://x.com/tttcrp'
+      link: https://x.com/tttcrp
 links:
-  web: 'https://denet.pro/'
-  github: 'https://github.com/denetpro'
-  doc: 'https://docs.denet.pro/'
-  blog: 'https://medium.com/denetpro'
-  twitter: 'https://x.com/DeNetPro'
-  telegram: 'https://t.me/denetnews'
-  discord: 'https://discord.com/invite/PSnjPCq4x5'
+  web: https://denet.pro/
+  github: https://github.com/denetpro
+  doc: https://docs.denet.pro/
+  blog: https://medium.com/denetpro
+  twitter: https://x.com/DeNetPro
+  telegram: https://t.me/denetnews
+  discord: https://discord.com/invite/PSnjPCq4x5
 sunset: false
 tokens:
   - name: DeNet File Token
     symbol: $DE
     network: Polygon
-    contract_address: '0x081ec4c0e30159c8259bad8f4887f83010a681dc'
-    token_link: 'https://polygonscan.com/token/0x081ec4c0e30159c8259bad8f4887f83010a681dc'
+    contract_address: "0x081ec4c0e30159c8259bad8f4887f83010a681dc"
+    token_link: https://polygonscan.com/token/0x081ec4c0e30159c8259bad8f4887f83010a681dc
 blockchain_features:
   opensource: true
   asset_custody_type: non-custody
   p2p: false
 privacy_policy:
   defined: false
+  link: https://denet.pro/privacy
 default_privacy: true
 tracebility:
   kyc: false
+  tracked_data: wallet address, IP address, device and OS type, app version,
+    purchase and usage records
 storage:
   decentralized: true
 usecases:
   - storage
-have_token: false
+have_token: true
 third_party_dependency: none
+logos:
+  - file: logo.png
+    ext: png
+    url: https://explorer-data.web3privacy.info/assets/projects/denet/logo.png
+nickname: Tenkeep (DeNet partner)
