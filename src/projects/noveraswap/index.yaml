@@ -1,0 +1,77 @@
+id: noveraswap
+name: NoveraSwap
+categories:
+  - defi
+usecases:
+  - defi
+ecosystem:
+  - monero
+  - bitcoin
+  - ethereum
+  - solana
+  - multichain
+description: Private crypto swaps for hundreds of coins and tokens without an account. Your payout address is locked when you create the order, and a signed receipt lets you check it yourself on the verify page, even offline. In private mode two independent exchange services carry out the swap so that neither sees both ends; an optional Monero route hides amounts as well. Works in Tor Browser and has an onion mirror that works without JavaScript.
+project_type: Cross-chain swap service
+product_launch_day: 2026-11-05T00:00:00.000Z
+sunset: false
+assets_used:
+  - btc
+  - eth
+  - xmr
+  - sol
+  - usdt
+  - usdc
+  - other
+have_token: false
+tokens: []
+fee: "Expected total cost shown in USD before you confirm"
+links:
+  web: https://noveraswap.com
+  blog: https://noveraswap.com/guides
+  github: ""
+  forum: ""
+  docs: https://noveraswap.com/api-docs
+  whitepaper: ""
+  block_explorer: ""
+  governance: ""
+  twitter: ""
+  discord: ""
+  telegram: ""
+  lens: ""
+  farcaster: ""
+logos:
+  - file: logo.png
+    ext: png
+    url: https://explorer-data.web3privacy.info/assets/projects/noveraswap/logo.png
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: false
+  upgradability:
+    enabled: false
+  asset_custody_type: non-custody
+  encryption: ""
+storage: {}
+privacy_policy:
+  defined: true
+  link: https://noveraswap.com/privacy
+  data_usage: Order details (coins, amounts, deposit, payout and refund addresses) are used only to carry out the swap and are deleted 72 hours after the order ends, or earlier on request from the order page. No IP addresses are stored, no tracking cookies, no analytics, no third-party scripts or fonts.
+compliance: No account and no identity documents asked by us. The independent exchange services that carry out the swap have their own compliance rules.
+tracebility:
+  kyc: false
+  tracked_data: Order details for 72 hours after the order ends; IP addresses are never stored (only a hash with a daily-changing salt to limit abuse).
+  sign_in_type_requirments: []
+default_privacy: true
+audits: []
+third_party_dependency: Independent instant-exchange services carry out the swaps.
+social_trust: ""
+technical_spof: ""
+team:
+  anonymous: true
+  teammembers: []
+funding: []
+history: []
