@@ -30,14 +30,14 @@ description: Zornado (https://zornado.cash) is an account-free cross-chain
 sunset: false
 have_token: false
 assets_used:
-  - XMR
-  - ZEC
-  - BTC
-  - ETH
-  - SOL
-  - USDC
-  - USDT
-  - TRX
+  - xmr
+  - zcash
+  - btc
+  - eth
+  - sol
+  - usdc
+  - usdt
+  - other
 links:
   web: https://zornado.cash
   docs: https://zornado.cash/openapi.json
