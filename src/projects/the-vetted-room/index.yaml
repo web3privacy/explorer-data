@@ -60,6 +60,7 @@ technical_spof: zkTLS attestation depends on Primus Labs as third-party
   provider; MVP backend and credential issuer run on a centralized
   FastAPI/PostgreSQL/Redis deployment (single issuer verification callback).
 team:
+  anonymous: false
   teammembers:
     - name: Qingyu Zhao
       link: https://x.com/TheVettedRoom
