@@ -1,0 +1,17 @@
+categories:
+  - applications
+usecases:
+  - currency
+ecosystem:
+  - multichain
+description: RDVCC provides multi-currency virtual Visa and Mastercard cards
+  built for privacy-preserving online spend, SaaS subscriptions, AI APIs, cloud
+  billing, and e-commerce ad accounts with configurable card limits.
+sunset: false
+links:
+  web: https://rdvcc.com/en/products
+name: RDVCC Virtual Credit Cards
+have_token: false
+privacy_policy:
+  defined: false
+id: rdvcc-virtual-credit-cards
