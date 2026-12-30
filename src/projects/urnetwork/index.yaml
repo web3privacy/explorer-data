@@ -6,9 +6,7 @@ usecases:
   - vpn
 ecosystem:
   - solana
-description: A decentralized privacy network. Traffic exits through members' devices,
-  and providers earn for the bandwidth they share. URnetwork keeps no logs. Open
-  source (MPL-2.0).
+description: "A decentralized privacy network. Traffic exits through members' devices, and providers earn for the bandwidth they share. URnetwork keeps no traffic logs: it never records the sites you visit, what you send or your DNS queries. Open source (MPL-2.0)."
 sunset: false
 links:
   web: https://ur.io
@@ -37,10 +35,10 @@ blockchain_features:
 privacy_policy:
   defined: true
   link: https://ur.io/privacy
-  data_usage: none
+  data_usage: "See the privacy policy: https://ur.io/privacy"
 tracebility:
   kyc: false
-  tracked_data: none
+  tracked_data: "No traffic logs. Service logs, kept 7 days, drop IP addresses and replace account and device IDs with keyed hashes."
 default_privacy: true
 audits:
   - name: Cure53 - connect protocol, data plane, session encryption and peer identity;
