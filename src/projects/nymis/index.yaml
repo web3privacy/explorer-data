@@ -23,10 +23,33 @@ project_status:
   mainnet: true
   testnet: false
 blockchain_features:
+  encryption: Encrypted server-side swap order recovery records
   asset_custody_type: non-custody
+technology:
+  type: Web application
 privacy_policy:
-  defined: false
+  defined: true
   link: https://nymis.io/privacy-policy
+  data_usage: >-
+    Nymis processes submitted wallet addresses and public blockchain and attribution
+    data for analysis; limited technical and usage data for service operation and
+    analytics; and, for swaps, quote and order details shared with the selected
+    provider. Optional saved reports are retained for 90 days. Swap order records
+    are encrypted and normally removed about seven days after the deposit window.
+tracebility:
+  tracked_data: >-
+    Submitted wallet addresses, public blockchain and attribution data, analysis
+    results, limited technical information, and product-usage metrics. Optional
+    saved reports and swap order recovery records have separate retention; see
+    the privacy policy. Swap providers receive order details for the selected route.
+  kyc: false
+  sign_in_type_requirments:
+    - None
+third_party_dependency: >-
+  Nymis does not custody funds. Scans, analytics and swaps depend on third-party
+  blockchain data, RPC, identity, analytics and infrastructure services; selected
+  swap providers process orders under their own terms and privacy practices.
+  Provider KYC and refund policies vary by route.
 name: Nymis
 have_token: false
 id: nymis
