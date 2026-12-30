@@ -1,0 +1,53 @@
+id: latens
+name: Latens
+categories:
+  - defi
+  - applications
+description: Open-source private-payments network. Zero-knowledge proofs (Halo2, no trusted
+  setup) hide amounts and the people involved. Wallets connect only over I2P and Tor
+  (Windows uses Tor only). Mainnet Beta, not independently audited. One operator runs all
+  validators today.
+ecosystem:
+  - other
+usecases:
+  - currency
+  - wallets
+product_launch_day: 2026-12-02T00:00:00.000Z
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: true
+  version: Mainnet Beta
+project_phase: beta
+sunset: false
+links:
+  web: https://latensnetwork.com
+  github: https://github.com/latensnetwork/latens
+  docs: https://github.com/latensnetwork/latens#readme
+  whitepaper: https://latensnetwork.com/latens-whitepaper.pdf
+  discord: https://discord.gg/2N8gCSEm7n
+  telegram: https://t.me/Latenscom
+team:
+  anonymous: true
+  teammembers:
+    - name: Ghost
+      link: https://latensnetwork.com
+have_token: true
+tokens:
+  - name: Latens
+    symbol: LTNS
+assets_used: []
+default_privacy: true
+tracebility:
+  kyc: false
+blockchain_features:
+  opensource: true
+  asset_custody_type: non-custody
+  p2p: true
+  encryption: Halo2 zero-knowledge proofs, encrypted payment notes, I2P, Tor
+technology:
+  type: ZK (Halo2, IPA over the Pasta curves, no trusted setup)
+storage:
+  decentralized: false
+technical_spof: One operator runs all three validators
+audits: []
