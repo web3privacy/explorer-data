@@ -34,12 +34,15 @@ links:
   telegram: https://t.me/anoww8
   farcaster: https://farcaster.xyz/ano.base.eth
   block_explorer: https://basescan.org/address/0x91fD83aff9897E0978019Da234c7BB335512a9FC
+project_phase: mainnet
 project_status:
   version: mainnet
   live_status: true
   mainnet: true
   testnet: false
 blockchain_features:
+  opensource: true
+  p2p: false
   asset_custody_type: non-custody
   upgradability:
     enabled: true
