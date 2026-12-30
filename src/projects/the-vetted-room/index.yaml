@@ -10,22 +10,21 @@ ecosystem:
   - other
 description: >-
   The Vetted Room is privacy-first access infrastructure for high-trust rooms.
-  Users prove an asset tier (A8/A9) without exposing balances or PII using
-  Passkey (WebAuthn), zkTLS (Primus Labs), SD-JWT verifiable credentials, and a
-  dynamic replay-resistant Door Pass QR.
+    Users prove a verified-assets tier (A8/A9) without exposing balances or PII
+  using Passkey (WebAuthn), zkTLS (Primus Labs), SD-JWT verifiable credentials,
+  and a dynamic replay-resistant Door Pass QR.
 
 
   Demo A8 card is mock-issued for showcase; we do not claim real user asset
   verification yet. Payment never grants a tier; A8/A9 can only be issued by the
-  verification callback (tier_scope = net_worth). No custody, no asset
+  verification callback (tier_scope = verified_assets). No custody, no asset
   management, no trade matching.
 product_launch_day: 2026-12-15T16:00:00.000Z
 sunset: false
 links:
   web: https://thevettedroom.com
-  github: https://github.com/vettedroom/the-vetted-room
   twitter: https://x.com/TheVettedRoom
-  docs: https://github.com/vettedroom/the-vetted-room
+  docs: https://thevettedroom.com/about
 project_status:
   version: mvp
   live_status: true
@@ -33,7 +32,7 @@ project_status:
   testnet: false
 blockchain_features:
   asset_custody_type: non-custody
-  opensource: true
+    opensource: false
   encryption: zkTLS (Primus Labs), Passkey (WebAuthn), SD-JWT VC (ES256)
 default_privacy: true
 privacy_policy:
@@ -53,8 +52,8 @@ tracebility:
     transaction history, or PII stored
 third_party_dependency: Primus Labs (zkTLS verification), Dodo Payments
   (membership checkout / payment processing)
-social_trust: Open-source codebase on GitHub (vettedroom/the-vetted-room),
-  public Product Hunt launch page, and public X account (@TheVettedRoom).
+social_trust: Independent verification standards and a public /verify page,
+  a public Product Hunt launch page, and a public X account (@TheVettedRoom).
   Invite-only Genesis Trust Node network is being onboarded.
 technical_spof: zkTLS attestation depends on Primus Labs as third-party
   provider; MVP backend and credential issuer run on a centralized
