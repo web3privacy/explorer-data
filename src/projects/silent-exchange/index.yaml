@@ -1,0 +1,81 @@
+id: silent-exchange
+name: Silent.Exchange
+categories:
+  - defi
+usecases:
+  - currency
+ecosystem:
+  - monero
+  - bitcoin
+  - ethereum
+  - multichain
+description: >-
+  No-account crypto swap service since 2021. No sign-up, no email; 1,100+ coins
+  and networks (the exact list changes with market availability), sent to the
+  wallet address you choose. Two modes: Open Trades (default) and Silent Trades.
+  In Silent Trades no KYC is asked, and a flagged deposit goes back to the
+  refund address, minus the network fee. Works over Tor (even with JavaScript
+  off) and I2P (silentexchange.i2p).
+product_launch_day: 2021-11-05T00:00:00.000Z
+sunset: false
+assets_used:
+  - btc
+  - xmr
+  - eth
+  - usdt
+  - usdc
+  - sol
+  - zcash
+  - other
+have_token: false
+tokens: []
+links:
+  web: https://silent.exchange/?s=l-w3p
+  blog: ""
+  github: ""
+  forum: ""
+  docs: https://silent.exchange/developers
+  whitepaper: ""
+  block_explorer: ""
+  governance: ""
+  twitter: https://x.com/silentexchange
+  discord: ""
+  telegram: ""
+  lens: ""
+  farcaster: ""
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: false
+  upgradability:
+    enabled: false
+  asset_custody_type: non-custodial
+  encryption: instant swap
+storage: {}
+privacy_policy:
+  defined: true
+  link: https://silent.exchange/privacy
+  data_usage: ""
+compliance: "Open Trades: a deposit flagged by the automatic AML check may be paused and the user asked where the coins came from, rarely for ID. Silent Trades: no KYC asked."
+tracebility:
+  kyc: false
+  tracked_data: ""
+  sign_in_type_requirments: []
+default_privacy: false
+audits: []
+third_party_dependency: instant swap counterparties
+social_trust: ""
+technical_spof: ""
+team:
+  anonymous: true
+  teammembers: []
+funding: []
+history: []
+logos:
+  - file: logo.png
+    ext: png
+    url: https://explorer-data.web3privacy.info/assets/projects/silent-exchange/logo.png
