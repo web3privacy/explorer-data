@@ -1,0 +1,96 @@
+id: defleek
+name: Defleek
+categories:
+  - defi
+  - applications
+description: >-
+  Self-custody web interface for cross-chain swaps, gas refuels, and transfers.
+  Compare direct public routes alongside private routes where a third-party
+  provider settles deposit and payout in separate transactions from its own
+  liquidity. Use a connected wallet or a one-time manual deposit without an
+  account.
+team:
+  anonymous: true
+  teammembers: []
+links:
+  web: https://defleek.com
+  blog: https://defleek.com/blog
+  github: ""
+  forum: ""
+  docs: https://defleek.com/help
+  whitepaper: ""
+  block_explorer: ""
+  governance: ""
+  twitter: ""
+  discord: ""
+  telegram: https://t.me/defleekhq
+  lens: ""
+  farcaster: ""
+usecases:
+  - bridge
+  - defi
+  - dapps
+have_token: false
+third_party_dependency: >-
+  Third-party cross-chain routers and liquidity providers execute routes and
+  screen addresses under their own compliance rules.
+logos:
+  - file: logo.png
+    ext: png
+    url: https://explorer-data.web3privacy.info/assets/projects/defleek/logo.png
+ecosystem:
+  - ethereum
+  - solana
+  - bitcoin
+  - multichain
+  - other
+sunset: false
+assets_used:
+  - eth
+  - btc
+  - usdc
+  - usdt
+  - dai
+  - sol
+  - other
+tokens: []
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: false
+  upgradability:
+    enabled: false
+  asset_custody_type: non-custody
+  encryption: Separate provider-liquidity payout (not a cryptographic privacy pool)
+storage: {}
+privacy_policy:
+  defined: true
+  link: https://defleek.com/privacy
+  data_usage: >-
+    No user accounts or tracking cookies. Defleek clears order addresses and
+    deposit hashes from its own server automatically after settlement, while
+    third-party providers follow their own retention policies.
+compliance: >-
+  Third-party providers screen addresses before and after deposit and may
+  request verification during a compliance review. Availability depends on the
+  provider and your jurisdiction.
+tracebility:
+  kyc: false
+  tracked_data: >-
+    No accounts, no advertising trackers, and no IP addresses written to Defleek
+    server logs. Some private route providers receive forwarded request metadata
+    under their own policies (see https://defleek.com/privacy). Error telemetry
+    strips PII, IP addresses, and wallet addresses.
+  sign_in_type_requirments: []
+default_privacy: false
+audits: []
+social_trust: ""
+technical_spof: >-
+  Web interface and third-party liquidity providers; Defleek v1 deploys no
+  custom smart contracts and never holds user funds or keys.
+funding: []
+history: []
