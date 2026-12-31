@@ -1,0 +1,21 @@
+categories:
+  - applications
+usecases:
+  - wallets
+ecosystem:
+  - bitcoin
+  - ethereum
+  - solana
+  - multichain
+description: Open-source Android wallet for Bitcoin, Ethereum, Tron and Solana.
+  Users can connect to their own Bitcoin Electrum server. The app collects no
+  analytics. Public blockchain nodes can see the device IP address.
+sunset: false
+links:
+  web: https://flickwallet.app
+  github: https://github.com/xianwen/flickwallet
+name: Flick Wallet
+have_token: false
+privacy_policy:
+  defined: false
+id: flick-wallet
