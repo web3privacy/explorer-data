@@ -1,0 +1,74 @@
+name: Changoo
+categories:
+  - defi
+usecases:
+  - defi
+  - dapps
+ecosystem:
+  - bitcoin
+  - ethereum
+  - monero
+  - solana
+  - multichain
+  - other
+description: Crypto to crypto swaps without an account. Choose a pair, send your
+  coins and follow the order live from deposit to payout. Monero works in both
+  directions, rates are floating or fixed, and email is optional.
+product_launch_day: 2026-10-29T00:00:00.000Z
+sunset: false
+assets_used:
+  - btc
+  - eth
+  - xmr
+  - zcash
+  - usdt
+  - usdc
+  - dai
+  - sol
+  - other
+have_token: false
+tokens: []
+links:
+  web: https://changoo.io
+  blog: https://changoo.io/blog
+  github: ""
+  forum: ""
+  docs: https://changoo.io/developers
+  whitepaper: ""
+  block_explorer: ""
+  governance: ""
+  twitter: https://x.com/changooswap
+  discord: ""
+  telegram: https://t.me/changoo_io
+  lens: ""
+  farcaster: ""
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: false
+  upgradability:
+    enabled: false
+  asset_custody_type: non-custody
+  encryption: ""
+storage: {}
+privacy_policy:
+  defined: true
+  link: https://changoo.io/privacy
+  data_usage: ""
+compliance: ""
+tracebility:
+  kyc: false
+  tracked_data: ""
+  sign_in_type_requirments: []
+default_privacy: false
+audits: []
+third_party_dependency: ""
+social_trust: ""
+technical_spof: ""
+funding: []
+history: []
+id: changoo
