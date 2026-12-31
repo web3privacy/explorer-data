@@ -1,0 +1,78 @@
+id: swapking
+name: SwapKing
+categories:
+  - defi
+usecases:
+  - defi
+ecosystem:
+  - monero
+  - bitcoin
+  - ethereum
+  - solana
+  - multichain
+description: "Instant crypto-to-crypto swap service for 300+ coins, including
+  Monero in both directions. Standard swaps need no account and no KYC: the
+  user enters a receiving address, sends from their own wallet to a one-time
+  deposit address, and the swapped coins go to the receiving address.
+  Transactions are risk-screened, and a flagged one can be held and need
+  verification. Fixed or floating rates."
+product_launch_day: "2025-04-04"
+sunset: false
+assets_used:
+  - btc
+  - eth
+  - xmr
+  - usdt
+  - sol
+  - other
+have_token: false
+tokens: []
+links:
+  web: https://swapking.io/
+  blog: ""
+  github: https://github.com/swapKingExch
+  forum: ""
+  docs: https://documenter.getpostman.com/view/3860691/2sBXcEif2G
+  whitepaper: ""
+  block_explorer: ""
+  governance: ""
+  twitter: https://x.com/SwapKing_io
+  discord: ""
+  telegram: https://t.me/swapking_Exch
+  lens: ""
+  farcaster: ""
+logos:
+  - file: logo.svg
+    ext: svg
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+blockchain_features:
+  opensource: false
+  upgradability:
+    enabled: false
+  asset_custody_type: non-custody
+  encryption: ""
+storage: {}
+privacy_policy:
+  defined: true
+  link: https://swapking.io/privacy-policy
+  data_usage: Transaction addresses, transaction hashes and exchange IDs; cookies
+compliance: Risk-based AML screening; flagged transactions may need verification
+tracebility:
+  kyc: false
+  tracked_data: Transaction addresses, transaction hashes, exchange IDs
+  sign_in_type_requirments: []
+default_privacy: false
+audits: []
+third_party_dependency: Rates and liquidity come from multiple third-party providers.
+social_trust: ""
+technical_spof: ""
+team:
+  anonymous: true
+  teammembers: []
+funding: []
+history: []
