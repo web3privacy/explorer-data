@@ -7,8 +7,7 @@ usecases:
 ecosystem:
   - multichain
 description: |-
-  Revolutionizing Web3 Security:
-  On-Chain End-to-End Encryption with a Trustless MPC Network
+  Soda Labs builds Bubble, a privacy layer for public EVM chains that uses multi-party computation (MPC) with garbled circuits. Its ERC-7984 confidential tokens encrypt amounts and balances with standard AES, while addresses remain visible. Soda's ERC-7984 tokens are live on seven mainnets: Ethereum, Arbitrum One, Polygon PoS, Avalanche C-Chain, Celo, Robinhood Chain and XDC Network.
 sunset: false
 assets_used:
   - other
@@ -19,7 +18,7 @@ links:
   blog: https://www.sodalabs.xyz/blog/
   github: https://github.com/soda-mpc
   forum: ""
-  docs: ""
+  docs: https://docs.sodalabs.xyz
   whitepaper: ""
   block_explorer: ""
   governance: ""
@@ -29,9 +28,9 @@ links:
   lens: ""
   farcaster: ""
 project_status:
-  live_status: false
-  mainnet: false
-  testnet: false
+  live_status: true
+  mainnet: true
+  testnet: true
 blockchain_features:
   opensource: true
   upgradability:
@@ -49,17 +48,19 @@ tracebility:
   tracked_data: ""
   sign_in_type_requirments: []
 default_privacy: false
-audits: []
+audits:
+  - name: Hacken, Garbling-Based MPC Protocol Review and Security Analysis (2025)
+    url: https://hacken.io/audits/soda-labs/l1-soda-labs-mpc-jan2025/
+    time: "2025-08-04"
+  - name: Hacken, gcEVM-Based Blockchain Protocol Security Analysis (2025)
+    url: https://hacken.io/audits/soda-labs/
+    time: "2025-08-12"
 third_party_dependency: ""
 social_trust: ""
 technical_spof: ""
 team:
   anonymous: false
-  teammembers:
-    - name: Avishay Yanai
-      link: https://www.sodalabs.xyz/
-    - name: Meital Levy
-      link: https://www.sodalabs.xyz/
+  teammembers: []
 funding: []
 history: []
 id: soda-labs
