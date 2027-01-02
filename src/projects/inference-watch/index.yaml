@@ -1,0 +1,56 @@
+id: inference-watch
+name: inference.watch
+categories:
+  - applications
+  - infrastructure
+usecases:
+  - ai
+  - tee
+ecosystem:
+  - multichain
+  - ethereum
+  - solana
+description: >-
+  Open-source observatory tracking 137 decentralized and confidential AI
+  networks (142 MIT-licensed adapters covering live pricing, latency,
+  settlement verification, and TEE attestation status), paired with a zero-KYC,
+  zero-log OpenAI and Anthropic (/v1/messages) meta-router across 20
+  decentralized AI and hardware TEE pools (Intel TDX, AMD SEV-SNP, NVIDIA CC).
+  Funded via 214+ tokens across 39 chains through NEAR Intents 1-Click
+  (including ZEC, USDC, USDT, BTC, ETH, SOL, and OKB) or Base Mainnet USDC
+  x402, with offline-verifiable Ed25519 receipts.
+sunset: false
+have_token: false
+assets_used:
+  - zcash
+  - usdc
+  - usdt
+  - eth
+  - btc
+  - sol
+  - other
+links:
+  web: https://inference.watch
+  github: https://github.com/theYahia/inferencewatch-adapters
+  docs: https://inference.watch/llms.txt
+project_phase: mainnet
+project_status:
+  live_status: true
+  mainnet: true
+  testnet: false
+  version: mainnet
+technology:
+  type: TEE
+  features:
+    - Confidential compute
+    - Zero-KYC inference routing
+    - Ed25519 verifiable receipts
+blockchain_features:
+  opensource: true
+  asset_custody_type: non-custody
+  p2p: true
+default_privacy: true
+tracebility:
+  kyc: false
+  tracked_data: None (zero prompt logging, IP stripping)
+licences: MIT
